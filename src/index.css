@@ -113,3 +113,19 @@ FOOTER
     background-color: var(--primary-dark);
     transform: scale(1.05);
 }
+
+/* =====================
+RESPONSIVE
+===================== */
+@media (max-width: 400px) {
+    .product-footer {
+        flex-direction: column;
+        gap: 1.2rem;
+        align-items: flex-start;
+    }
+
+    .btn-add {
+        width: 100%;
+        text-align: center;
+    }
+}
